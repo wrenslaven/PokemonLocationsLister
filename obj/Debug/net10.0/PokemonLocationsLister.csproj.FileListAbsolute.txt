@@ -1,0 +1,14 @@
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\bin\Debug\net10.0\PokemonLocationsLister.exe
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\bin\Debug\net10.0\PokemonLocationsLister.deps.json
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\bin\Debug\net10.0\PokemonLocationsLister.runtimeconfig.json
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\bin\Debug\net10.0\PokemonLocationsLister.dll
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\bin\Debug\net10.0\PokemonLocationsLister.pdb
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\PokemonLocationsLister.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\PokemonLocationsLister.AssemblyInfoInputs.cache
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\PokemonLocationsLister.AssemblyInfo.cs
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\PokemonLocationsLister.csproj.CoreCompileInputs.cache
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\PokemonLocationsLister.dll
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\refint\PokemonLocationsLister.dll
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\PokemonLocationsLister.pdb
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\PokemonLocationsLister.genruntimeconfig.cache
+C:\Users\wrens\Documents\Projects\PokemonLocationsLister\obj\Debug\net10.0\ref\PokemonLocationsLister.dll
